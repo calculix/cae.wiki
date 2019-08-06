@@ -1,5 +1,3 @@
-# TODO
-
 **Done for the new release**
 
 + Fixed *boundary line in ccx_dom.inp: added missig NEW|MOD values of parameter OP.
